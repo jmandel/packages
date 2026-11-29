@@ -40927,6 +40927,12 @@
         "repo": "https://github.com/hl7-be/workflow",
         "branch": "draft",
         "lastSeen": "2026-11-11T15:09:23.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7-be/workflow/branches/main/package.tgz",
+        "repo": "https://github.com/hl7-be/workflow",
+        "branch": "main",
+        "lastSeen": "2026-11-29T16:44:58.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7-be/workflow/branches/draft/package.tgz"
@@ -62058,7 +62064,7 @@
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/cql-ig",
         "branch": "main",
-        "lastSeen": "2026-11-29T03:09:35.000Z"
+        "lastSeen": "2026-11-29T16:18:01.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/v1.0.0-ballot/package.tgz",
@@ -62136,7 +62142,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-cqm/branches/main/package.tgz",
         "repo": "https://github.com/HL7/fhir-cqm",
         "branch": "main",
-        "lastSeen": "2026-11-18T15:06:48.000Z"
+        "lastSeen": "2026-11-29T16:46:14.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/cqf-measures/branches/master/package.tgz",
@@ -62484,7 +62490,7 @@
         "url": "https://build.fhir.org/ig/HL7/crmi-ig/branches/master/package.tgz",
         "repo": "https://github.com/HL7/crmi-ig",
         "branch": "master",
-        "lastSeen": "2026-11-27T16:02:20.000Z"
+        "lastSeen": "2026-11-29T14:35:54.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/crmi-ig/branches/main/package.tgz",
@@ -67009,6 +67015,12 @@
         "repo": "https://github.com/HL7/molecular-definition-data-types",
         "branch": "replace-contained-examples",
         "lastSeen": "2026-11-26T11:07:37.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/removing-contained-resources-ak/package.tgz",
+        "repo": "https://github.com/HL7/molecular-definition-data-types",
+        "branch": "removing-contained-resources-ak",
+        "lastSeen": "2026-11-29T13:47:24.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/main/package.tgz"
@@ -67482,7 +67494,7 @@
         "url": "https://build.fhir.org/ig/HL7/phd/branches/FHIR-R6/package.tgz",
         "repo": "https://github.com/HL7/phd",
         "branch": "FHIR-R6",
-        "lastSeen": "2026-11-26T18:59:00.000Z"
+        "lastSeen": "2026-11-29T14:39:18.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/phd/branches/2.0.0/package.tgz",
