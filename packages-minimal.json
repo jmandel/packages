@@ -928,6 +928,14 @@
     }
   },
   {
+    "name": "ch.fhir.ig.ch-idmp",
+    "current": {
+      "url": "https://build.fhir.org/ig/seicodyne/ch-idmp/branches/main/package.tgz",
+      "repo": "https://github.com/seicodyne/ch-idmp",
+      "branch": "main"
+    }
+  },
+  {
     "name": "ch.fhir.ig.ch-ig",
     "current": {
       "url": "https://build.fhir.org/ig/ahdis/ch-ig/branches/master/package.tgz",
@@ -4709,6 +4717,14 @@
       "url": "https://build.fhir.org/ig/hl7-eu/discharge-report/branches/master/package.tgz",
       "repo": "https://github.com/hl7-eu/discharge-report",
       "branch": "master"
+    }
+  },
+  {
+    "name": "hl7.fhir.eu.ecg",
+    "current": {
+      "url": "https://build.fhir.org/ig/hl7-eu/ecg/branches/main/package.tgz",
+      "repo": "https://github.com/hl7-eu/ecg",
+      "branch": "main"
     }
   },
   {
