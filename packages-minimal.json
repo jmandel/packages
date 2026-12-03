@@ -2144,6 +2144,14 @@
     }
   },
   {
+    "name": "fhir.cqf.skillsdemo",
+    "current": {
+      "url": "https://build.fhir.org/ig/cqframework/cqf-skills-demo/branches/main/package.tgz",
+      "repo": "https://github.com/cqframework/cqf-skills-demo",
+      "branch": "main"
+    }
+  },
+  {
     "name": "fhir.cqf.us.common",
     "current": {
       "url": "https://build.fhir.org/ig/cqframework/cqf-us/branches/master/package.tgz",
@@ -7760,6 +7768,14 @@
     }
   },
   {
+    "name": "hl7.v2plus.vocabulary",
+    "current": {
+      "url": "https://build.fhir.org/ig/mfaughn/v2vocabIG/branches/main/package.tgz",
+      "repo": "https://github.com/mfaughn/v2vocabIG",
+      "branch": "main"
+    }
+  },
+  {
     "name": "hl7.vulcan.template",
     "current": {
       "url": "https://build.fhir.org/ig/HL7/ig-template-vulcan/branches/master/package.tgz",
@@ -8588,6 +8604,14 @@
     "current": {
       "url": "https://build.fhir.org/ig/JohnMoehrke/disableSearches/branches/main/package.tgz",
       "repo": "https://github.com/JohnMoehrke/disableSearches",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "johnmoehrke.elementlabeling.example",
+    "current": {
+      "url": "https://build.fhir.org/ig/JohnMoehrke/ElementLabeling/branches/main/package.tgz",
+      "repo": "https://github.com/JohnMoehrke/ElementLabeling",
       "branch": "main"
     }
   },
