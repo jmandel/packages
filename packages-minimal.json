@@ -10264,6 +10264,14 @@
     }
   },
   {
+    "name": "rw.fhir.core",
+    "current": {
+      "url": "https://build.fhir.org/ig/KUBAHO3/rwanda-core-fhir-ig/branches/main/package.tgz",
+      "repo": "https://github.com/KUBAHO3/rwanda-core-fhir-ig",
+      "branch": "main"
+    }
+  },
+  {
     "name": "rwanda.fhir.smart-immunizations-measles",
     "current": {
       "url": "https://build.fhir.org/ig/Emma-Marie-UMUTONIWASE/smart-immunizations-measles/branches/main/package.tgz",
