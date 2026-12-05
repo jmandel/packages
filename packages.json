@@ -26334,7 +26334,7 @@
         "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/feat-back-referral-v0-2-0/package.tgz",
         "repo": "https://github.com/UPM-NTHC/ph-ereferral",
         "branch": "feat-back-referral-v0-2-0",
-        "lastSeen": "2026-12-04T13:37:33.000Z"
+        "lastSeen": "2026-12-05T08:35:09.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/chore-standardize-names-titles/package.tgz",
@@ -74430,7 +74430,7 @@
         "url": "https://build.fhir.org/ig/IHE/ihe-ig-template/branches/master/package.tgz",
         "repo": "https://github.com/IHE/ihe-ig-template",
         "branch": "master",
-        "lastSeen": "2026-10-21T19:57:49.000Z"
+        "lastSeen": "2026-12-05T10:09:40.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/IHE/ihe-ig-template/branches/mlj_update_domain_name_images/package.tgz",
@@ -74455,6 +74455,12 @@
         "repo": "https://github.com/IHE/ihe-ig-template",
         "branch": "fix-duplicate-project-nav-id",
         "lastSeen": "2026-11-11T15:15:39.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/IHE/ihe-ig-template/branches/oe_author_rules/package.tgz",
+        "repo": "https://github.com/IHE/ihe-ig-template",
+        "branch": "oe_author_rules",
+        "lastSeen": "2026-12-05T06:48:11.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/IHE/ihe-ig-template/branches/master/package.tgz"
@@ -84763,6 +84769,12 @@
         "repo": "https://github.com/minvws/generiekefuncties-docs",
         "branch": "feedback-zorgab-gfa",
         "lastSeen": "2026-12-03T11:55:11.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/minvws/generiekefuncties-docs/branches/authz-update-after-authn-for-push/package.tgz",
+        "repo": "https://github.com/minvws/generiekefuncties-docs",
+        "branch": "authz-update-after-authn-for-push",
+        "lastSeen": "2026-12-05T08:34:04.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/minvws/generiekefuncties-docs/branches/deployment-and-fixes/package.tgz"
