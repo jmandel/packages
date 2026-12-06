@@ -2202,7 +2202,7 @@
         "url": "https://build.fhir.org/ig/frankoemig/bloodpressure/branches/main/package.tgz",
         "repo": "https://github.com/frankoemig/bloodpressure",
         "branch": "main",
-        "lastSeen": "2026-11-06T16:32:37.000Z"
+        "lastSeen": "2026-12-05T21:51:16.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/frankoemig/bloodpressure/branches/main/package.tgz"
@@ -11604,7 +11604,7 @@
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/cms-qmd",
         "branch": "main",
-        "lastSeen": "2026-12-03T18:23:29.000Z"
+        "lastSeen": "2026-12-06T00:55:54.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/QICore6-pattern-updates/package.tgz",
@@ -11706,7 +11706,7 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2026/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2026",
         "branch": "main",
-        "lastSeen": "2026-11-25T17:37:36.000Z"
+        "lastSeen": "2026-12-05T20:10:41.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-qicore-2025/branches/ld-20260526-fix-bad-measure-data/package.tgz",
@@ -11725,6 +11725,54 @@
         "repo": "https://github.com/cqframework/dqm-content-cms-2026",
         "branch": "in-madie",
         "lastSeen": "2026-10-13T13:42:13.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/initial-2027-setup/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "initial-2027-setup",
+        "lastSeen": "2026-12-05T19:34:54.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cqminferences-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cqminferences-madie",
+        "lastSeen": "2026-12-05T22:36:16.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/shared-libraries-baseline/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "shared-libraries-baseline",
+        "lastSeen": "2026-12-06T00:01:48.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cqmconcepts-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cqmconcepts-madie",
+        "lastSeen": "2026-12-05T21:42:34.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-medicationcommon-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-medicationcommon-madie",
+        "lastSeen": "2026-12-05T23:55:28.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0002-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0002-madie",
+        "lastSeen": "2026-12-06T00:39:57.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-claimcommon-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-claimcommon-madie",
+        "lastSeen": "2026-12-05T23:18:11.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/main/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "main",
+        "lastSeen": "2026-12-06T00:50:24.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/cqframework/dqm-content-qicore-2025/branches/master/package.tgz"
@@ -19800,7 +19848,7 @@
         "url": "https://build.fhir.org/ig/cqframework/sample-content-ig/branches/master/package.tgz",
         "repo": "https://github.com/cqframework/sample-content-ig",
         "branch": "master",
-        "lastSeen": "2026-12-03T14:50:11.000Z"
+        "lastSeen": "2026-12-05T22:35:24.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/sample-content-ig/branches/qa-fixes/package.tgz",
@@ -20005,6 +20053,18 @@
         "repo": "https://github.com/cqframework/sample-content-ig",
         "branch": "qa",
         "lastSeen": "2026-12-02T14:51:28.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/sample-content-ig/branches/fix-function-anchor-regex-timeout/package.tgz",
+        "repo": "https://github.com/cqframework/sample-content-ig",
+        "branch": "fix-function-anchor-regex-timeout",
+        "lastSeen": "2026-12-05T22:11:24.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/sample-content-ig/branches/fix-overloaded-function-anchors/package.tgz",
+        "repo": "https://github.com/cqframework/sample-content-ig",
+        "branch": "fix-overloaded-function-anchors",
+        "lastSeen": "2026-12-05T21:14:54.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/cqframework/sample-content-ig/branches/master/package.tgz"
@@ -42930,7 +42990,7 @@
         "url": "https://build.fhir.org/ig/hl7dk/dk-core/branches/master/package.tgz",
         "repo": "https://github.com/hl7dk/dk-core",
         "branch": "master",
-        "lastSeen": "2026-12-05T14:15:59.000Z"
+        "lastSeen": "2026-12-05T22:40:33.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7dk/dk-core/branches/2.2.0/package.tgz",
@@ -43272,7 +43332,7 @@
         "url": "https://build.fhir.org/ig/hl7dk/dk-core/branches/feature-new-region/package.tgz",
         "repo": "https://github.com/hl7dk/dk-core",
         "branch": "feature-new-region",
-        "lastSeen": "2026-12-05T15:04:28.000Z"
+        "lastSeen": "2026-12-05T22:29:34.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7dk/dk-core/branches/master/package.tgz"
