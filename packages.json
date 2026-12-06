@@ -11604,7 +11604,7 @@
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/cms-qmd",
         "branch": "main",
-        "lastSeen": "2026-12-06T00:55:54.000Z"
+        "lastSeen": "2026-12-06T06:15:53.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/QICore6-pattern-updates/package.tgz",
@@ -11772,7 +11772,103 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2027",
         "branch": "main",
-        "lastSeen": "2026-12-06T00:50:24.000Z"
+        "lastSeen": "2026-12-06T06:45:06.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0122-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0122-madie",
+        "lastSeen": "2026-12-06T04:18:28.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0124-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0124-madie",
+        "lastSeen": "2026-12-06T05:05:08.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0131-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0131-madie",
+        "lastSeen": "2026-12-06T06:19:20.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0074-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0074-madie",
+        "lastSeen": "2026-12-06T02:39:39.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0125-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0125-madie",
+        "lastSeen": "2026-12-06T05:24:34.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0050-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0050-madie",
+        "lastSeen": "2026-12-06T01:24:19.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0117-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0117-madie",
+        "lastSeen": "2026-12-06T04:01:33.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0090-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0090-madie",
+        "lastSeen": "2026-12-06T03:48:07.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0128-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0128-madie",
+        "lastSeen": "2026-12-06T05:38:03.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0068-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0068-madie",
+        "lastSeen": "2026-12-06T02:19:12.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0129-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0129-madie",
+        "lastSeen": "2026-12-06T05:53:51.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0056-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0056-madie",
+        "lastSeen": "2026-12-06T01:37:44.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0130-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0130-madie",
+        "lastSeen": "2026-12-06T06:09:22.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0022-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0022-madie",
+        "lastSeen": "2026-12-06T01:00:42.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0133-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0133-madie",
+        "lastSeen": "2026-12-06T06:31:32.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0069-madie/package.tgz",
+        "repo": "https://github.com/cqframework/dqm-content-cms-2027",
+        "branch": "extract-cms0069-madie",
+        "lastSeen": "2026-12-06T02:24:49.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/cqframework/dqm-content-qicore-2025/branches/master/package.tgz"
@@ -26400,7 +26496,7 @@
         "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/chore-standardize-names-titles/package.tgz",
         "repo": "https://github.com/UPM-NTHC/ph-ereferral",
         "branch": "chore-standardize-names-titles",
-        "lastSeen": "2026-12-04T15:02:50.000Z"
+        "lastSeen": "2026-12-06T08:05:38.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/issue-158-pin-ph-core-0-2-1/package.tgz",
@@ -26412,7 +26508,13 @@
         "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/fix-bp-slice-hints/package.tgz",
         "repo": "https://github.com/UPM-NTHC/ph-ereferral",
         "branch": "fix-bp-slice-hints",
-        "lastSeen": "2026-12-04T16:30:51.000Z"
+        "lastSeen": "2026-12-06T08:06:30.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/UPM-NTHC/ph-ereferral/branches/fix-valueset-canonical-www/package.tgz",
+        "repo": "https://github.com/UPM-NTHC/ph-ereferral",
+        "branch": "fix-valueset-canonical-www",
+        "lastSeen": "2026-12-06T08:44:05.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/jldalisay95/ph-ereferral-jld/branches/issue-11-jld-rename-ig-id/package.tgz"
@@ -27084,7 +27186,7 @@
         "url": "https://build.fhir.org/ig/HL7/ig-template-base2/branches/main/package.tgz",
         "repo": "https://github.com/HL7/ig-template-base2",
         "branch": "main",
-        "lastSeen": "2026-12-01T02:35:28.000Z"
+        "lastSeen": "2026-12-06T03:53:46.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/ig-template-base2/branches/2026-09-gg-html-fixes/package.tgz",
@@ -29316,7 +29418,7 @@
         "url": "https://build.fhir.org/ig/HL7/ig-template-hl7/branches/master/package.tgz",
         "repo": "https://github.com/HL7/ig-template-hl7",
         "branch": "master",
-        "lastSeen": "2026-12-01T02:35:36.000Z"
+        "lastSeen": "2026-12-06T03:56:24.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/ig-template-hl7/branches/costateixeira-patch-1/package.tgz",
@@ -29604,7 +29706,7 @@
         "url": "https://build.fhir.org/ig/HL7/ig-template-cda/branches/master/package.tgz",
         "repo": "https://github.com/HL7/ig-template-cda",
         "branch": "master",
-        "lastSeen": "2026-12-01T02:39:26.000Z"
+        "lastSeen": "2026-12-06T03:54:40.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/ig-template-cda/branches/master/package.tgz"
@@ -30276,7 +30378,7 @@
         "url": "https://build.fhir.org/ig/HL7/ig-template-davinci/branches/master/package.tgz",
         "repo": "https://github.com/HL7/ig-template-davinci",
         "branch": "master",
-        "lastSeen": "2026-12-01T02:39:57.000Z"
+        "lastSeen": "2026-12-06T03:55:06.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/ig-template-davinci/branches/jduteau-patch-1/package.tgz",
@@ -62796,7 +62898,7 @@
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/cql-ig",
         "branch": "main",
-        "lastSeen": "2026-11-30T22:35:10.000Z"
+        "lastSeen": "2026-12-06T06:00:49.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/v1.0.0-ballot/package.tgz",
@@ -70464,7 +70566,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/fhir-tx-ecosystem-ig",
         "branch": "main",
-        "lastSeen": "2026-12-04T04:36:47.000Z"
+        "lastSeen": "2026-12-06T03:27:19.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/2025-01-gg-display-lang/package.tgz",
@@ -73122,7 +73224,7 @@
         "url": "https://build.fhir.org/ig/HL7/ig-template-utg/branches/master/package.tgz",
         "repo": "https://github.com/HL7/ig-template-utg",
         "branch": "master",
-        "lastSeen": "2026-11-20T06:38:06.000Z"
+        "lastSeen": "2026-12-06T03:56:55.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/ig-template-utg/branches/master/package.tgz"
@@ -80442,7 +80544,7 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2025/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2025",
         "branch": "main",
-        "lastSeen": "2026-11-23T15:47:46.000Z"
+        "lastSeen": "2026-12-06T00:54:20.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2025/branches/qicore-diff/package.tgz",
