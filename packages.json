@@ -9492,7 +9492,7 @@
         "url": "https://build.fhir.org/ig/hl7ch/ch-term/branches/master/package.tgz",
         "repo": "https://github.com/hl7ch/ch-term",
         "branch": "master",
-        "lastSeen": "2026-12-07T13:55:43.000Z"
+        "lastSeen": "2026-12-08T06:09:58.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7ch/ch-term/branches/38-monthly-check-of-csvs-for-swissmedic-vaccines/package.tgz",
@@ -11628,7 +11628,7 @@
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/cms-qmd",
         "branch": "main",
-        "lastSeen": "2026-12-07T22:59:18.000Z"
+        "lastSeen": "2026-12-08T05:45:27.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/QICore6-pattern-updates/package.tgz",
@@ -11802,7 +11802,7 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2027",
         "branch": "main",
-        "lastSeen": "2026-12-07T22:56:19.000Z"
+        "lastSeen": "2026-12-08T06:08:14.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0122-madie/package.tgz",
@@ -20274,7 +20274,7 @@
         "url": "https://build.fhir.org/ig/FHIR/sample-ig/branches/master/package.tgz",
         "repo": "https://github.com/FHIR/sample-ig",
         "branch": "master",
-        "lastSeen": "2026-11-20T17:15:33.000Z"
+        "lastSeen": "2026-12-08T02:56:57.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/trifork/medcom-ig-sample/branches/master/package.tgz",
@@ -24798,7 +24798,7 @@
         "url": "https://build.fhir.org/ig/nw-gmsa/nw-gmsa.github.com/branches/main/package.tgz",
         "repo": "https://github.com/nw-gmsa/nw-gmsa.github.com",
         "branch": "main",
-        "lastSeen": "2026-12-03T07:39:17.000Z"
+        "lastSeen": "2026-12-08T06:21:11.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/nw-gmsa/nw-gmsa.github.com/branches/cancer-nos-cross-region-genetic-counselling/package.tgz",
@@ -52398,7 +52398,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-ecdx/branches/Version-2.1.1/package.tgz",
         "repo": "https://github.com/HL7/davinci-ecdx",
         "branch": "Version-2.1.1",
-        "lastSeen": "2026-12-02T15:40:40.000Z"
+        "lastSeen": "2026-12-08T05:42:48.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/davinci-ecdx/branches/master/package.tgz"
@@ -52501,6 +52501,132 @@
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "FHIR-57829",
         "lastSeen": "2026-12-01T05:31:22.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57352/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-57352",
+        "lastSeen": "2026-12-08T06:15:11.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57476/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-57476",
+        "lastSeen": "2026-12-08T06:09:00.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57896/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-57896",
+        "lastSeen": "2026-12-08T06:02:31.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56606/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56606",
+        "lastSeen": "2026-12-08T06:07:35.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-59502/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-59502",
+        "lastSeen": "2026-12-08T06:03:53.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-59699/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-59699",
+        "lastSeen": "2026-12-08T06:09:34.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-58703/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-58703",
+        "lastSeen": "2026-12-08T06:07:18.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56792/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56792",
+        "lastSeen": "2026-12-08T06:09:19.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60042/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60042",
+        "lastSeen": "2026-12-08T06:03:02.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-59917/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-59917",
+        "lastSeen": "2026-12-08T06:03:32.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56604/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56604",
+        "lastSeen": "2026-12-08T06:07:59.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57472/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-57472",
+        "lastSeen": "2026-12-08T06:09:45.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57471/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-57471",
+        "lastSeen": "2026-12-08T06:07:49.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56214/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56214",
+        "lastSeen": "2026-12-08T06:15:31.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56608/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56608",
+        "lastSeen": "2026-12-08T06:15:27.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60071/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60071",
+        "lastSeen": "2026-12-08T06:01:18.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56701/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56701",
+        "lastSeen": "2026-12-08T06:10:27.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-59780/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-59780",
+        "lastSeen": "2026-12-08T06:02:37.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56702/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56702",
+        "lastSeen": "2026-12-08T06:11:54.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-58810/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-58810",
+        "lastSeen": "2026-12-08T06:05:31.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56885/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56885",
+        "lastSeen": "2026-12-08T06:02:15.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/davinci-crd/branches/master/package.tgz"
@@ -56232,7 +56358,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-pacio-adi/branches/master/package.tgz",
         "repo": "https://github.com/HL7/fhir-pacio-adi",
         "branch": "master",
-        "lastSeen": "2026-12-07T15:23:44.000Z"
+        "lastSeen": "2026-12-08T04:41:12.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/pacio-adi/branches/master/package.tgz",
@@ -56802,7 +56928,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-pacio-adi/branches/mlt-postSTU2BallotChanges/package.tgz",
         "repo": "https://github.com/HL7/fhir-pacio-adi",
         "branch": "mlt-postSTU2BallotChanges",
-        "lastSeen": "2026-12-07T15:22:49.000Z"
+        "lastSeen": "2026-12-08T04:40:02.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-pacio-adi/branches/LRN-Updates/package.tgz",
@@ -56826,7 +56952,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-pacio-adi/branches/hc-agent-consent-examples/package.tgz",
         "repo": "https://github.com/HL7/fhir-pacio-adi",
         "branch": "hc-agent-consent-examples",
-        "lastSeen": "2026-12-02T03:49:18.000Z"
+        "lastSeen": "2026-12-08T03:41:35.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/fhir-pacio-adi/branches/master/package.tgz"
@@ -62040,7 +62166,7 @@
         "url": "https://build.fhir.org/ig/HL7/cg-incubator/branches/main/package.tgz",
         "repo": "https://github.com/HL7/cg-incubator",
         "branch": "main",
-        "lastSeen": "2026-12-03T13:57:54.000Z"
+        "lastSeen": "2026-12-08T08:07:30.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/cg-incubator/branches/qa-fixes-ak/package.tgz",
@@ -62112,7 +62238,7 @@
         "url": "https://build.fhir.org/ig/HL7/cg-incubator/branches/tx-nordics-unknown-codes/package.tgz",
         "repo": "https://github.com/HL7/cg-incubator",
         "branch": "tx-nordics-unknown-codes",
-        "lastSeen": "2026-12-07T11:30:29.000Z"
+        "lastSeen": "2026-12-08T07:39:04.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/cg-incubator/branches/main/package.tgz"
@@ -67998,7 +68124,7 @@
         "url": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/main/package.tgz",
         "repo": "https://github.com/HL7/molecular-definition-data-types",
         "branch": "main",
-        "lastSeen": "2026-12-07T13:45:00.000Z"
+        "lastSeen": "2026-12-08T08:06:34.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/focus-cs-ak/package.tgz",
@@ -68137,6 +68263,18 @@
         "repo": "https://github.com/HL7/molecular-definition-data-types",
         "branch": "cg-incubator-ballot-dependency",
         "lastSeen": "2026-12-07T09:27:13.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/tx-annotation-wording/package.tgz",
+        "repo": "https://github.com/HL7/molecular-definition-data-types",
+        "branch": "tx-annotation-wording",
+        "lastSeen": "2026-12-08T07:38:29.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/remove-tx-annotations/package.tgz",
+        "repo": "https://github.com/HL7/molecular-definition-data-types",
+        "branch": "remove-tx-annotations",
+        "lastSeen": "2026-12-08T08:05:39.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/molecular-definition-data-types/branches/main/package.tgz"
@@ -71389,6 +71527,12 @@
         "repo": "https://github.com/HL7/FHIRPath",
         "branch": "3.1.0-ballot",
         "lastSeen": "2026-11-30T17:55:45.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/FHIRPath/branches/2026Dec-Ballot/package.tgz",
+        "repo": "https://github.com/HL7/FHIRPath",
+        "branch": "2026Dec-Ballot",
+        "lastSeen": "2026-12-08T01:28:01.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/FHIRPath/branches/master/package.tgz"
@@ -74502,7 +74646,43 @@
         "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/clinical-views/package.tgz",
         "repo": "https://github.com/HL7Sweden/basprofiler-r4",
         "branch": "clinical-views",
-        "lastSeen": "2026-12-03T20:49:31.000Z"
+        "lastSeen": "2026-12-08T07:24:47.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/hsa-forskrivarkod-namingsystems/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "hsa-forskrivarkod-namingsystems",
+        "lastSeen": "2026-12-08T07:36:50.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/move-root-scripts/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "move-root-scripts",
+        "lastSeen": "2026-12-08T07:28:42.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/ignore-oid-warnings/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "ignore-oid-warnings",
+        "lastSeen": "2026-12-08T07:37:49.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/practitioner-role-example/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "practitioner-role-example",
+        "lastSeen": "2026-12-08T07:43:58.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/pin-en-qualifier/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "pin-en-qualifier",
+        "lastSeen": "2026-12-08T07:46:06.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/term-params-in-artifacts/package.tgz",
+        "repo": "https://github.com/HL7Sweden/basprofiler-r4",
+        "branch": "term-params-in-artifacts",
+        "lastSeen": "2026-12-08T07:37:56.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/master/package.tgz"
@@ -84907,6 +85087,12 @@
         "repo": "https://github.com/Nictiz/GBB-IG",
         "branch": "_generated_GBB-232-Device-compliesWithProfile-removal",
         "lastSeen": "2026-12-07T13:51:38.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_GBB-230-Condition-DefinitionValueset/package.tgz",
+        "repo": "https://github.com/Nictiz/GBB-IG",
+        "branch": "_generated_GBB-230-Condition-DefinitionValueset",
+        "lastSeen": "2026-12-08T08:09:42.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_Verrichting/package.tgz"
@@ -91710,7 +91896,7 @@
         "url": "https://build.fhir.org/ig/TWNHIFHIR/pas/branches/1.3.2/package.tgz",
         "repo": "https://github.com/TWNHIFHIR/pas",
         "branch": "1.3.2",
-        "lastSeen": "2026-12-04T08:29:40.000Z"
+        "lastSeen": "2026-12-08T03:22:02.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/TWNHIFHIR/pas/branches/main/package.tgz"
@@ -92586,7 +92772,7 @@
         "url": "https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/branches/main/package.tgz",
         "repo": "https://github.com/uzinfocom-org/digital-health-ig",
         "branch": "main",
-        "lastSeen": "2026-12-07T14:08:59.000Z"
+        "lastSeen": "2026-12-08T06:06:17.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/branches/sync-aliases/package.tgz",
@@ -93865,6 +94051,18 @@
         "repo": "https://github.com/uzinfocom-org/digital-health-ig",
         "branch": "code-deprecation-guideline",
         "lastSeen": "2026-12-07T12:26:22.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/branches/device-registry-terminology/package.tgz",
+        "repo": "https://github.com/uzinfocom-org/digital-health-ig",
+        "branch": "device-registry-terminology",
+        "lastSeen": "2026-12-08T07:33:50.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/branches/medication-schedule-provenance-targets/package.tgz",
+        "repo": "https://github.com/uzinfocom-org/digital-health-ig",
+        "branch": "medication-schedule-provenance-targets",
+        "lastSeen": "2026-12-08T07:34:42.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/vadi2/DHP-temp/branches/rename-package-and-canonicals/package.tgz"
