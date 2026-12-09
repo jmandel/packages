@@ -11634,7 +11634,7 @@
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/cms-qmd",
         "branch": "main",
-        "lastSeen": "2026-12-08T15:02:14.000Z"
+        "lastSeen": "2026-12-08T22:35:01.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/cms-qmd/branches/QICore6-pattern-updates/package.tgz",
@@ -11808,7 +11808,7 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/main/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2027",
         "branch": "main",
-        "lastSeen": "2026-12-08T16:20:15.000Z"
+        "lastSeen": "2026-12-08T22:13:17.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/extract-cms0122-madie/package.tgz",
@@ -35274,7 +35274,7 @@
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-encounter/branches/master/package.tgz",
         "repo": "https://github.com/hl7au/au-fhir-encounter",
         "branch": "master",
-        "lastSeen": "2026-11-17T05:30:03.000Z"
+        "lastSeen": "2026-12-09T04:16:40.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-encounter/branches/ft_bundle-draft/package.tgz",
@@ -52422,7 +52422,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-ecdx/branches/Version-2.1.1/package.tgz",
         "repo": "https://github.com/HL7/davinci-ecdx",
         "branch": "Version-2.1.1",
-        "lastSeen": "2026-12-08T05:42:48.000Z"
+        "lastSeen": "2026-12-09T01:56:26.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/davinci-ecdx/branches/master/package.tgz"
@@ -53604,7 +53604,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-epdx/branches/master/package.tgz",
         "repo": "https://github.com/HL7/davinci-epdx",
         "branch": "master",
-        "lastSeen": "2026-12-08T18:14:45.000Z"
+        "lastSeen": "2026-12-08T20:40:10.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-epdx/branches/provider_api/package.tgz",
@@ -53821,6 +53821,12 @@
         "repo": "https://github.com/HL7/davinci-epdx",
         "branch": "fix-hints-2.2.1",
         "lastSeen": "2026-12-08T18:10:34.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-epdx/branches/fix-58701-home/package.tgz",
+        "repo": "https://github.com/HL7/davinci-epdx",
+        "branch": "fix-58701-home",
+        "lastSeen": "2026-12-08T20:39:40.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/davinci-epdx/branches/master/package.tgz"
@@ -70968,7 +70974,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/fhir-tx-ecosystem-ig",
         "branch": "main",
-        "lastSeen": "2026-12-07T04:21:42.000Z"
+        "lastSeen": "2026-12-09T03:54:58.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/2025-01-gg-display-lang/package.tgz",
@@ -92088,7 +92094,7 @@
         "url": "https://build.fhir.org/ig/Lorex/TWLongTermCare_IG_Build/branches/dev/package.tgz",
         "repo": "https://github.com/Lorex/TWLongTermCare_IG_Build",
         "branch": "dev",
-        "lastSeen": "2026-12-08T15:22:24.000Z"
+        "lastSeen": "2026-12-09T01:44:59.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/Lorex/TWLongTermCare_IG_Build/branches/main/package.tgz"
@@ -92100,7 +92106,7 @@
         "url": "https://build.fhir.org/ig/Lorex/TW_HomeCare_IG_Build/branches/main/package.tgz",
         "repo": "https://github.com/Lorex/TW_HomeCare_IG_Build",
         "branch": "main",
-        "lastSeen": "2026-12-08T15:46:34.000Z"
+        "lastSeen": "2026-12-09T01:42:11.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/Lorex/TW_HomeCare_IG_Build/branches/main/package.tgz"
