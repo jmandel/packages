@@ -136,6 +136,14 @@
     }
   },
   {
+    "name": "ch.openehr.ig.ch-diagnosis",
+    "current": {
+      "url": "https://build.fhir.org/ig/openEHR-ch/IG_Diagnoseliste/branches/main/package.tgz",
+      "repo": "https://github.com/openEHR-ch/IG_Diagnoseliste",
+      "branch": "main"
+    }
+  },
+  {
     "name": "clicsante.template.base",
     "current": {
       "url": "https://build.fhir.org/ig/trimoz-technologies/hl7-fhir-template/branches/master/package.tgz",
@@ -328,6 +336,14 @@
     }
   },
   {
+    "name": "hl7.eu.fhir.readi",
+    "current": {
+      "url": "https://build.fhir.org/ig/hl7-eu/readi-r4/branches/master/package.tgz",
+      "repo": "https://github.com/hl7-eu/readi-r4",
+      "branch": "master"
+    }
+  },
+  {
     "name": "hl7.fhir.au.base",
     "current": {
       "url": "https://build.fhir.org/ig/hl7au/au-fhir-base/branches/master/package.tgz",
@@ -410,9 +426,9 @@
   {
     "name": "hl7.fhir.be.terminology",
     "current": {
-      "url": "https://build.fhir.org/ig/hl7-be/terminology/branches/vaccine-code-lyme/package.tgz",
+      "url": "https://build.fhir.org/ig/hl7-be/terminology/branches/master/package.tgz",
       "repo": "https://github.com/hl7-be/terminology",
-      "branch": "vaccine-code-lyme"
+      "branch": "master"
     }
   },
   {
