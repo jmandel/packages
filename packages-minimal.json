@@ -1088,6 +1088,22 @@
     }
   },
   {
+    "name": "ch.openehr.fhir.template",
+    "current": {
+      "url": "https://build.fhir.org/ig/openEHR-ch/ch.openehr.fhir.template/branches/main/package.tgz",
+      "repo": "https://github.com/openEHR-ch/ch.openehr.fhir.template",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "ch.openehr.ig.ch-diagnosis",
+    "current": {
+      "url": "https://build.fhir.org/ig/openEHR-ch/IG_Diagnoseliste/branches/test-jonas/package.tgz",
+      "repo": "https://github.com/openEHR-ch/IG_Diagnoseliste",
+      "branch": "test-jonas"
+    }
+  },
+  {
     "name": "ch.raly.ig.raly-examples",
     "current": {
       "url": "https://build.fhir.org/ig/ralych/raly-examples/branches/main/package.tgz",
@@ -7845,6 +7861,14 @@
       "url": "https://build.fhir.org/ig/HL7Sweden/basprofiler-r4/branches/master/package.tgz",
       "repo": "https://github.com/HL7Sweden/basprofiler-r4",
       "branch": "master"
+    }
+  },
+  {
+    "name": "hl7se.fhir.r4.ig.laboratory",
+    "current": {
+      "url": "https://build.fhir.org/ig/HL7Sweden/laboratory/branches/develop/package.tgz",
+      "repo": "https://github.com/HL7Sweden/laboratory",
+      "branch": "develop"
     }
   },
   {
