@@ -35358,7 +35358,7 @@
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-core/branches/cr_fhir-57962/package.tgz",
         "repo": "https://github.com/hl7au/au-fhir-core",
         "branch": "cr_fhir-57962",
-        "lastSeen": "2026-12-01T00:21:28.000Z"
+        "lastSeen": "2026-12-13T11:58:25.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-core/branches/3.0.0-preview1/package.tgz",
@@ -35448,7 +35448,7 @@
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-encounter/branches/master/package.tgz",
         "repo": "https://github.com/hl7au/au-fhir-encounter",
         "branch": "master",
-        "lastSeen": "2026-12-09T04:16:40.000Z"
+        "lastSeen": "2026-12-13T09:25:42.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7au/au-fhir-encounter/branches/ft_bundle-draft/package.tgz",
@@ -52740,7 +52740,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57829/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "FHIR-57829",
-        "lastSeen": "2026-12-01T05:31:22.000Z"
+        "lastSeen": "2026-12-13T05:38:37.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57352/package.tgz",
@@ -52800,13 +52800,13 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-59917/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "FHIR-59917",
-        "lastSeen": "2026-12-08T06:03:32.000Z"
+        "lastSeen": "2026-12-13T05:50:28.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56604/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "FHIR-56604",
-        "lastSeen": "2026-12-09T06:43:35.000Z"
+        "lastSeen": "2026-12-13T05:37:30.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-57472/package.tgz",
@@ -52896,7 +52896,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60129/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "FHIR-60129",
-        "lastSeen": "2026-12-11T04:45:54.000Z"
+        "lastSeen": "2026-12-13T05:49:21.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/ChangeLog-2.2.2/package.tgz",
@@ -52908,13 +52908,259 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/QA/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "QA",
-        "lastSeen": "2026-12-11T06:46:58.000Z"
+        "lastSeen": "2026-12-13T05:52:39.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/test/package.tgz",
         "repo": "https://github.com/HL7/davinci-crd",
         "branch": "test",
         "lastSeen": "2026-12-11T13:48:26.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-56701-FHIR-57472/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-56701-FHIR-57472",
+        "lastSeen": "2026-12-13T05:36:32.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60148/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60148",
+        "lastSeen": "2026-12-13T06:43:01.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60149/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60149",
+        "lastSeen": "2026-12-13T06:43:51.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60150/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60150",
+        "lastSeen": "2026-12-13T05:37:23.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60151/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60151",
+        "lastSeen": "2026-12-13T05:43:04.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60152/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60152",
+        "lastSeen": "2026-12-13T05:47:13.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60153/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60153",
+        "lastSeen": "2026-12-13T05:49:14.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60154/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60154",
+        "lastSeen": "2026-12-13T05:52:40.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60155/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60155",
+        "lastSeen": "2026-12-13T05:43:56.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60156/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60156",
+        "lastSeen": "2026-12-13T05:37:37.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60157/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60157",
+        "lastSeen": "2026-12-13T05:42:11.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60158/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60158",
+        "lastSeen": "2026-12-13T05:48:54.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60160/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60160",
+        "lastSeen": "2026-12-13T06:21:46.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60161/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60161",
+        "lastSeen": "2026-12-13T05:36:59.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60162/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60162",
+        "lastSeen": "2026-12-13T05:43:33.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60163/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60163",
+        "lastSeen": "2026-12-13T05:43:55.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60164/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60164",
+        "lastSeen": "2026-12-13T05:41:08.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60165/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60165",
+        "lastSeen": "2026-12-13T05:38:45.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60166/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60166",
+        "lastSeen": "2026-12-13T05:49:36.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60167/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60167",
+        "lastSeen": "2026-12-13T05:44:04.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60168/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60168",
+        "lastSeen": "2026-12-13T05:43:54.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60169/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60169",
+        "lastSeen": "2026-12-13T05:37:45.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60170/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60170",
+        "lastSeen": "2026-12-13T05:42:48.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60171/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60171",
+        "lastSeen": "2026-12-13T05:52:37.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60172/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60172",
+        "lastSeen": "2026-12-13T06:21:52.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60173/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60173",
+        "lastSeen": "2026-12-13T05:48:41.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60174/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60174",
+        "lastSeen": "2026-12-13T05:50:28.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60175/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60175",
+        "lastSeen": "2026-12-13T06:22:07.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60178/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60178",
+        "lastSeen": "2026-12-13T05:44:19.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60180/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60180",
+        "lastSeen": "2026-12-13T05:43:13.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60181/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60181",
+        "lastSeen": "2026-12-13T05:52:28.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60182/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60182",
+        "lastSeen": "2026-12-13T05:34:47.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60183/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60183",
+        "lastSeen": "2026-12-13T05:35:43.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60184/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60184",
+        "lastSeen": "2026-12-13T05:36:42.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60186/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60186",
+        "lastSeen": "2026-12-13T05:36:40.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60187/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60187",
+        "lastSeen": "2026-12-13T05:37:30.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60189/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60189",
+        "lastSeen": "2026-12-13T05:37:32.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60191/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60191",
+        "lastSeen": "2026-12-13T05:38:50.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60192/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60192",
+        "lastSeen": "2026-12-13T05:45:22.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/FHIR-60193/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "FHIR-60193",
+        "lastSeen": "2026-12-13T05:55:06.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/davinci-crd/branches/remove-unrendered-pages/package.tgz",
+        "repo": "https://github.com/HL7/davinci-crd",
+        "branch": "remove-unrendered-pages",
+        "lastSeen": "2026-12-13T05:43:56.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/davinci-crd/branches/master/package.tgz"
@@ -63546,7 +63792,7 @@
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/cql-ig",
         "branch": "main",
-        "lastSeen": "2026-12-11T21:58:33.000Z"
+        "lastSeen": "2026-12-13T16:18:15.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/cql-ig/branches/v1.0.0-ballot/package.tgz",
@@ -71268,7 +71514,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/fhir-tx-ecosystem-ig",
         "branch": "main",
-        "lastSeen": "2026-12-12T13:09:11.000Z"
+        "lastSeen": "2026-12-13T11:10:22.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig/branches/2025-01-gg-display-lang/package.tgz",
