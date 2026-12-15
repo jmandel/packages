@@ -1048,6 +1048,14 @@
     }
   },
   {
+    "name": "ch.fhir.ig.svcm-test",
+    "current": {
+      "url": "https://build.fhir.org/ig/ralych/swiss-vaccine-mgmt-test-ig/branches/main/package.tgz",
+      "repo": "https://github.com/ralych/swiss-vaccine-mgmt-test-ig",
+      "branch": "main"
+    }
+  },
+  {
     "name": "ch.fhir.ig.template",
     "current": {
       "url": "https://build.fhir.org/ig/hl7ch/ig-template/branches/master/package.tgz",
@@ -2732,6 +2740,14 @@
     "current": {
       "url": "https://build.fhir.org/ig/medigree/translations.langpack/branches/main/package.tgz",
       "repo": "https://github.com/medigree/translations.langpack",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "fhir.twcrlf",
+    "current": {
+      "url": "https://build.fhir.org/ig/cylab-tw/TWCR_LF_FSH_0_1_1/branches/main/package.tgz",
+      "repo": "https://github.com/cylab-tw/TWCR_LF_FSH_0_1_1",
       "branch": "main"
     }
   },
@@ -11004,6 +11020,38 @@
     "current": {
       "url": "https://build.fhir.org/ig/pablumar/github-guia-tsi/branches/main/package.tgz",
       "repo": "https://github.com/pablumar/github-guia-tsi",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "tw.fhir.oncology.core",
+    "current": {
+      "url": "https://build.fhir.org/ig/SitatechCo/TW_Oncology_Core_IG_Build/branches/main/package.tgz",
+      "repo": "https://github.com/SitatechCo/TW_Oncology_Core_IG_Build",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "tw.fhir.oncology.qi.breast",
+    "current": {
+      "url": "https://build.fhir.org/ig/SitatechCo/TW_BreastCancer_QI_IG_Build/branches/main/package.tgz",
+      "repo": "https://github.com/SitatechCo/TW_BreastCancer_QI_IG_Build",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "tw.fhir.oncology.qi.gastric",
+    "current": {
+      "url": "https://build.fhir.org/ig/SitatechCo/TW_GastricCancer_QI_IG_Build/branches/main/package.tgz",
+      "repo": "https://github.com/SitatechCo/TW_GastricCancer_QI_IG_Build",
+      "branch": "main"
+    }
+  },
+  {
+    "name": "tw.fhir.oncology.qi.lung",
+    "current": {
+      "url": "https://build.fhir.org/ig/SitatechCo/TW_LungCancer_QI_IG_Build/branches/main/package.tgz",
+      "repo": "https://github.com/SitatechCo/TW_LungCancer_QI_IG_Build",
       "branch": "main"
     }
   },
