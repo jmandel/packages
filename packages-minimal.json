@@ -2264,6 +2264,14 @@
     }
   },
   {
+    "name": "fhir.experimental.template",
+    "current": {
+      "url": "https://build.fhir.org/ig/HL7/ig-template-experimental/branches/add-ig-ini/package.tgz",
+      "repo": "https://github.com/HL7/ig-template-experimental",
+      "branch": "add-ig-ini"
+    }
+  },
+  {
     "name": "fhir.fshtank",
     "current": {
       "url": "https://build.fhir.org/ig/standardhealth/FSHTank/branches/master/package.tgz",
