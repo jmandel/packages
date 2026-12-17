@@ -1715,6 +1715,18 @@
     ],
     "current": "https://build.fhir.org/ig/arkhn/arkhn-ig-osiris/branches/master/package.tgz"
   },
+  "au.cdi.terminology": {
+    "name": "au.cdi.terminology",
+    "locations": [
+      {
+        "url": "https://build.fhir.org/ig/aehrc/aucdi-terminology/branches/main/package.tgz",
+        "repo": "https://github.com/aehrc/aucdi-terminology",
+        "branch": "main",
+        "lastSeen": "2026-12-17T03:55:39.000Z"
+      }
+    ],
+    "current": "https://build.fhir.org/ig/aehrc/aucdi-terminology/branches/main/package.tgz"
+  },
   "au.csiro.fhir.au-primarycare": {
     "name": "au.csiro.fhir.au-primarycare",
     "locations": [
@@ -4375,6 +4387,12 @@
         "repo": "https://github.com/hl7ch/ch-core",
         "branch": "494-prepare-release-v7.0.0",
         "lastSeen": "2026-11-30T10:56:47.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7ch/ch-core/branches/template-0.7.1/package.tgz",
+        "repo": "https://github.com/hl7ch/ch-core",
+        "branch": "template-0.7.1",
+        "lastSeen": "2026-12-17T08:30:21.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7ch/ch-core/branches/master/package.tgz"
@@ -11376,7 +11394,7 @@
         "url": "https://build.fhir.org/ig/openEHR-ch/IG_Diagnoseliste/branches/main/package.tgz",
         "repo": "https://github.com/openEHR-ch/IG_Diagnoseliste",
         "branch": "main",
-        "lastSeen": "2026-12-11T10:40:48.000Z"
+        "lastSeen": "2026-12-17T07:48:00.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/openEHR-ch/IG_Diagnoseliste/branches/rlu_fix/package.tgz",
@@ -16962,7 +16980,7 @@
         "url": "https://build.fhir.org/ig/fut-infrastructure/implementation-guide/branches/release_2027.1/package.tgz",
         "repo": "https://github.com/fut-infrastructure/implementation-guide",
         "branch": "release_2027.1",
-        "lastSeen": "2026-12-15T11:56:09.000Z"
+        "lastSeen": "2026-12-17T09:29:30.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/fut-infrastructure/implementation-guide/branches/FUT1-25491-Fix-IG-ValueSet-defined-as-intersection/package.tgz",
@@ -29869,6 +29887,12 @@
         "repo": "https://github.com/hl7au/au-terminology",
         "branch": "governance-and-processes",
         "lastSeen": "2026-12-15T00:02:09.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7au/au-terminology/branches/remove-publisher-scripts/package.tgz",
+        "repo": "https://github.com/hl7au/au-terminology",
+        "branch": "remove-publisher-scripts",
+        "lastSeen": "2026-12-17T05:27:07.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7au/au-terminology/branches/ig-skeleton/package.tgz"
@@ -38292,7 +38316,7 @@
         "url": "https://build.fhir.org/ig/hl7-be/allergy/branches/text-only-code-example/package.tgz",
         "repo": "https://github.com/hl7-be/allergy",
         "branch": "text-only-code-example",
-        "lastSeen": "2026-11-23T15:38:01.000Z"
+        "lastSeen": "2026-12-17T10:01:35.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7-be/allergy/branches/v1.3.0/package.tgz",
@@ -38508,7 +38532,7 @@
         "url": "https://build.fhir.org/ig/hl7-be/core/branches/master/package.tgz",
         "repo": "https://github.com/hl7-be/core",
         "branch": "master",
-        "lastSeen": "2026-12-15T12:50:38.000Z"
+        "lastSeen": "2026-12-17T08:24:23.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/hl7-be/core/branches/issue-57/package.tgz",
@@ -75756,7 +75780,7 @@
         "url": "https://build.fhir.org/ig/TEHIK-EE/ig-ee-allergy/branches/main/package.tgz",
         "repo": "https://github.com/TEHIK-EE/ig-ee-allergy",
         "branch": "main",
-        "lastSeen": "2026-12-16T14:35:31.000Z"
+        "lastSeen": "2026-12-17T07:58:28.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/TEHIK-EE/ig-ee-allergy/branches/working/package.tgz",
@@ -86179,6 +86203,12 @@
         "repo": "https://github.com/Nictiz/GBB-IG",
         "branch": "_generated_GBB-93-note-extension",
         "lastSeen": "2026-12-16T13:08:16.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_GBB-243-Insurance-ID/package.tgz",
+        "repo": "https://github.com/Nictiz/GBB-IG",
+        "branch": "_generated_GBB-243-Insurance-ID",
+        "lastSeen": "2026-12-17T10:21:56.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_Verrichting/package.tgz"
@@ -92670,7 +92700,7 @@
         "url": "https://build.fhir.org/ig/healthymind-tech/ntucc-fhir-colorectal-cancer-ig/branches/main/package.tgz",
         "repo": "https://github.com/healthymind-tech/ntucc-fhir-colorectal-cancer-ig",
         "branch": "main",
-        "lastSeen": "2026-12-16T23:09:32.000Z"
+        "lastSeen": "2026-12-17T03:06:26.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/healthymind-tech/ntucc-fhir-colorectal-cancer-ig/branches/main/package.tgz"
