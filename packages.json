@@ -20021,6 +20021,18 @@
     ],
     "current": "https://build.fhir.org/ig/Xt-EHR/xt-ehr-common/branches/main/package.tgz"
   },
+  "eu.jardin.fhir.models": {
+    "name": "eu.jardin.fhir.models",
+    "locations": [
+      {
+        "url": "https://build.fhir.org/ig/HL7-cz/Jardin/branches/main/package.tgz",
+        "repo": "https://github.com/HL7-cz/Jardin",
+        "branch": "main",
+        "lastSeen": "2026-12-18T17:15:41.000Z"
+      }
+    ],
+    "current": "https://build.fhir.org/ig/HL7-cz/Jardin/branches/main/package.tgz"
+  },
   "example.compiledjsontrial": {
     "name": "example.compiledjsontrial",
     "locations": [
@@ -32209,6 +32221,12 @@
         "repo": "https://github.com/hl7-eu/hl7.eu.terminology.common",
         "branch": "main",
         "lastSeen": "2026-10-24T21:10:10.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7-eu/hl7.eu.terminology.common/branches/fix-ig-build/package.tgz",
+        "repo": "https://github.com/hl7-eu/hl7.eu.terminology.common",
+        "branch": "fix-ig-build",
+        "lastSeen": "2026-12-18T17:20:03.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7-eu/hl7.eu.terminology.common/branches/main/package.tgz"
@@ -46578,7 +46596,13 @@
         "url": "https://build.fhir.org/ig/hl7-eu/imaging-r4/branches/20261118/package.tgz",
         "repo": "https://github.com/hl7-eu/imaging-r4",
         "branch": "20261118",
-        "lastSeen": "2026-12-18T11:27:15.000Z"
+        "lastSeen": "2026-12-18T15:47:22.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7-eu/imaging-r4/branches/seasonal-greetings/package.tgz",
+        "repo": "https://github.com/hl7-eu/imaging-r4",
+        "branch": "seasonal-greetings",
+        "lastSeen": "2026-12-18T15:46:49.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7-eu/imaging/branches/initial-version/package.tgz"
@@ -46621,6 +46645,12 @@
         "repo": "https://github.com/hl7-eu/imaging-api",
         "branch": "20261118",
         "lastSeen": "2026-12-18T11:25:34.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7-eu/imaging-api/branches/seasonal-greetings/package.tgz",
+        "repo": "https://github.com/hl7-eu/imaging-api",
+        "branch": "seasonal-greetings",
+        "lastSeen": "2026-12-18T15:45:21.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7-eu/imaging-api/branches/master/package.tgz"
@@ -47274,7 +47304,13 @@
         "url": "https://build.fhir.org/ig/hl7-eu/imaging-r5/branches/20261118/package.tgz",
         "repo": "https://github.com/hl7-eu/imaging-r5",
         "branch": "20261118",
-        "lastSeen": "2026-12-18T11:26:32.000Z"
+        "lastSeen": "2026-12-18T15:47:09.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/hl7-eu/imaging-r5/branches/seasonal-greetings/package.tgz",
+        "repo": "https://github.com/hl7-eu/imaging-r5",
+        "branch": "seasonal-greetings",
+        "lastSeen": "2026-12-18T15:46:19.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/hl7-eu/imaging/branches/qa-fixes-ballot1/package.tgz"
@@ -58734,7 +58770,7 @@
         "url": "https://build.fhir.org/ig/HL7/pco-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/pco-ig",
         "branch": "main",
-        "lastSeen": "2026-10-30T19:02:57.000Z"
+        "lastSeen": "2026-12-18T15:54:17.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/pco-ig/branches/1.0.0-ballot/package.tgz",
@@ -69486,7 +69522,7 @@
         "url": "https://build.fhir.org/ig/scc88/med-tech-label/branches/main/package.tgz",
         "repo": "https://github.com/scc88/med-tech-label",
         "branch": "main",
-        "lastSeen": "2026-12-17T22:03:46.000Z"
+        "lastSeen": "2026-12-18T17:47:52.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/scc88/med-tech-label/branches/main/package.tgz"
@@ -80730,13 +80766,13 @@
         "url": "https://build.fhir.org/ig/JohnMoehrke/ConsentAboutAI/branches/main/package.tgz",
         "repo": "https://github.com/JohnMoehrke/ConsentAboutAI",
         "branch": "main",
-        "lastSeen": "2026-12-09T22:38:20.000Z"
+        "lastSeen": "2026-12-18T16:11:58.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/JohnMoehrke/ConsentAboutAI/branches/R6/package.tgz",
         "repo": "https://github.com/JohnMoehrke/ConsentAboutAI",
         "branch": "R6",
-        "lastSeen": "2026-12-09T22:42:06.000Z"
+        "lastSeen": "2026-12-18T16:19:42.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/JohnMoehrke/ConsentAboutAI/branches/extension-depth/package.tgz",
@@ -80755,6 +80791,12 @@
         "repo": "https://github.com/JohnMoehrke/ConsentAboutAI",
         "branch": "ai-consent-profile-and-actors",
         "lastSeen": "2026-11-17T00:39:13.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/JohnMoehrke/ConsentAboutAI/branches/R5/package.tgz",
+        "repo": "https://github.com/JohnMoehrke/ConsentAboutAI",
+        "branch": "R5",
+        "lastSeen": "2026-12-18T16:20:33.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/JohnMoehrke/ConsentAboutAI/branches/main/package.tgz"
