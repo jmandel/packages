@@ -114,9 +114,9 @@
   {
     "name": "ch.fhir.ig.ch-epreg",
     "current": {
-      "url": "https://build.fhir.org/ig/hl7ch/ch-epreg/branches/patch_1.0.1/package.tgz",
+      "url": "https://build.fhir.org/ig/hl7ch/ch-epreg/branches/main/package.tgz",
       "repo": "https://github.com/hl7ch/ch-epreg",
-      "branch": "patch_1.0.1"
+      "branch": "main"
     }
   },
   {
@@ -125,6 +125,14 @@
       "url": "https://build.fhir.org/ig/ehealthsuisse/ch-health-dossier/branches/master/package.tgz",
       "repo": "https://github.com/ehealthsuisse/ch-health-dossier",
       "branch": "master"
+    }
+  },
+  {
+    "name": "ch.fhir.ig.ch-lab-report",
+    "current": {
+      "url": "https://build.fhir.org/ig/hl7ch/ch-lab-report/branches/patch_2.0.1/package.tgz",
+      "repo": "https://github.com/hl7ch/ch-lab-report",
+      "branch": "patch_2.0.1"
     }
   },
   {
