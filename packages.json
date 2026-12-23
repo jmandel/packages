@@ -4507,6 +4507,12 @@
         "repo": "https://github.com/ahdis/ch-ekm",
         "branch": "manifestation_exposure_travel",
         "lastSeen": "2026-12-23T12:50:20.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/ahdis/ch-ekm/branches/pdf_forms/package.tgz",
+        "repo": "https://github.com/ahdis/ch-ekm",
+        "branch": "pdf_forms",
+        "lastSeen": "2026-12-23T22:14:39.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/ahdis/ch-ekm/branches/master/package.tgz"
@@ -12396,7 +12402,7 @@
         "url": "https://build.fhir.org/ig/cqframework/dqm-content-cms-2027/branches/round-2/package.tgz",
         "repo": "https://github.com/cqframework/dqm-content-cms-2027",
         "branch": "round-2",
-        "lastSeen": "2026-12-23T18:03:47.000Z"
+        "lastSeen": "2026-12-23T22:09:33.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/cqframework/dqm-content-qicore-2025/branches/master/package.tgz"
@@ -64380,13 +64386,31 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-55630-access-controls/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-55630-access-controls",
-        "lastSeen": "2026-12-16T15:02:51.000Z"
+        "lastSeen": "2026-12-23T21:03:07.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60214-filler-order-basedon/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-60214-filler-order-basedon",
         "lastSeen": "2026-12-16T13:56:45.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60146-remove-state-machine/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "fhir-60146-remove-state-machine",
+        "lastSeen": "2026-12-23T20:54:59.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60226-fulfillment-task/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "fhir-60226-fulfillment-task",
+        "lastSeen": "2026-12-23T21:02:19.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60321-order-change-request-task/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "fhir-60321-order-change-request-task",
+        "lastSeen": "2026-12-23T21:01:21.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/main/package.tgz"
@@ -73524,7 +73548,7 @@
         "url": "https://build.fhir.org/ig/HL7/UTG/branches/master/package.tgz",
         "repo": "https://github.com/HL7/UTG",
         "branch": "master",
-        "lastSeen": "2026-12-23T17:44:51.000Z"
+        "lastSeen": "2026-12-23T18:49:58.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/UTG/branches/UP-184-valuesets-v2-0078-and-v3-observationintrerpretation-have-the-same-oid/package.tgz",
@@ -79248,7 +79272,7 @@
         "url": "https://build.fhir.org/ig/IHE/pharm-mpd/branches/98-pharm-6-submit-order-options/package.tgz",
         "repo": "https://github.com/IHE/pharm-mpd",
         "branch": "98-pharm-6-submit-order-options",
-        "lastSeen": "2026-12-11T21:36:58.000Z"
+        "lastSeen": "2026-12-23T21:29:02.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/IHE/pharm-mpd/branches/master/package.tgz"
