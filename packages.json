@@ -12870,7 +12870,7 @@
         "url": "https://build.fhir.org/ig/aehrc/smart-forms-ig/branches/master/package.tgz",
         "repo": "https://github.com/aehrc/smart-forms-ig",
         "branch": "master",
-        "lastSeen": "2026-12-11T04:11:46.000Z"
+        "lastSeen": "2026-12-24T02:36:01.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/aehrc/smart-forms-ig/branches/resource-tester/package.tgz",
@@ -13411,6 +13411,12 @@
         "repo": "https://github.com/aehrc/smart-forms-ig",
         "branch": "add-medication-request",
         "lastSeen": "2026-12-11T02:57:39.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/aehrc/smart-forms-ig/branches/remove-root-contained-valuesets/package.tgz",
+        "repo": "https://github.com/aehrc/smart-forms-ig",
+        "branch": "remove-root-contained-valuesets",
+        "lastSeen": "2026-12-24T01:40:17.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/aehrc/smart-forms-ig/branches/master/package.tgz"
@@ -53382,7 +53388,7 @@
         "url": "https://build.fhir.org/ig/HL7/davinci-alerts/branches/master/package.tgz",
         "repo": "https://github.com/HL7/davinci-alerts",
         "branch": "master",
-        "lastSeen": "2026-12-23T05:45:11.000Z"
+        "lastSeen": "2026-12-24T02:47:54.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/davinci-alerts/branches/1.1.0/package.tgz",
