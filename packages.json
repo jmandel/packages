@@ -25506,7 +25506,7 @@
         "url": "https://build.fhir.org/ig/nw-gmsa/nw-gmsa.github.com/branches/main/package.tgz",
         "repo": "https://github.com/nw-gmsa/nw-gmsa.github.com",
         "branch": "main",
-        "lastSeen": "2026-12-08T06:21:11.000Z"
+        "lastSeen": "2026-12-26T09:19:53.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/nw-gmsa/nw-gmsa.github.com/branches/cancer-nos-cross-region-genetic-counselling/package.tgz",
@@ -63984,7 +63984,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/main/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "main",
-        "lastSeen": "2026-12-16T16:57:20.000Z"
+        "lastSeen": "2026-12-26T09:17:17.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/improve-background/package.tgz",
@@ -64536,7 +64536,7 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-55630-access-controls/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-55630-access-controls",
-        "lastSeen": "2026-12-23T21:03:07.000Z"
+        "lastSeen": "2026-12-26T09:19:49.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60214-filler-order-basedon/package.tgz",
@@ -64548,19 +64548,37 @@
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60146-remove-state-machine/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-60146-remove-state-machine",
-        "lastSeen": "2026-12-23T20:54:59.000Z"
+        "lastSeen": "2026-12-26T09:18:52.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60226-fulfillment-task/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-60226-fulfillment-task",
-        "lastSeen": "2026-12-23T21:02:19.000Z"
+        "lastSeen": "2026-12-26T10:13:37.000Z"
       },
       {
         "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-60321-order-change-request-task/package.tgz",
         "repo": "https://github.com/HL7/fhir-cow-ig",
         "branch": "fhir-60321-order-change-request-task",
-        "lastSeen": "2026-12-23T21:01:21.000Z"
+        "lastSeen": "2026-12-26T09:18:56.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-50300-state-descriptions/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "fhir-50300-state-descriptions",
+        "lastSeen": "2026-12-26T10:14:58.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/fhir-50309-fhir-versions/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "fhir-50309-fhir-versions",
+        "lastSeen": "2026-12-26T09:18:02.000Z"
+      },
+      {
+        "url": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/remove-root-scripts/package.tgz",
+        "repo": "https://github.com/HL7/fhir-cow-ig",
+        "branch": "remove-root-scripts",
+        "lastSeen": "2026-12-26T09:16:21.000Z"
       }
     ],
     "current": "https://build.fhir.org/ig/HL7/fhir-cow-ig/branches/main/package.tgz"
